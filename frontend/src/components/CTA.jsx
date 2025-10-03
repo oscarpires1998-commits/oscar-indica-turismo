@@ -33,7 +33,7 @@ export const CTA = () => {
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6 mb-12">
+          <div className="flex flex-col items-center justify-center space-y-6 mb-12">
             <Button
               size="lg"
               onClick={() => window.open(mockData.company.whatsapp, '_blank')}
