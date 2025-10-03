@@ -7,6 +7,8 @@ export const mockData = {
     logo: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/213leths_72341A76-47E8-4E89-B6AB-1B189E362084.png",
     whatsapp: "https://wa.me/message/UUE3NEY4HHDRE1",
     instagram: "@oscarindica",
+    tiktok: "@oscarindica",
+    tiktok_url: "https://www.tiktok.com/@oscarindica",
     phone: "(11) 97877-1080"
   },
 
