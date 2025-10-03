@@ -14,6 +14,7 @@ import { Gallery } from "./components/Gallery";
 import { FAQ } from "./components/FAQ";
 import { CTA } from "./components/CTA";
 import { Footer } from "./components/Footer";
+import { AdminApp } from "./components/admin/AdminApp";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -55,9 +56,8 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={<Home />} />
+          <Route path="/admin" element={<AdminApp />} />
         </Routes>
       </BrowserRouter>
     </div>
