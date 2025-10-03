@@ -181,6 +181,11 @@ export const mockData = {
 
   // Gallery images
   gallery: [
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/ch0x2ijk_IMG_5839.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/kvktpgyx_IMG_5840.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xdxly7ga_IMG_5841.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/1ofqq01r_IMG_5842.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/fwwil8ig_IMG_5843.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/v7nqz05o_IMG_5837.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bygrdrn2_IMG_5835.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/i01cdv2b_IMG_5838.jpeg",
@@ -193,9 +198,7 @@ export const mockData = {
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/3m611f7m_IMG_5867.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/71y9kpbs_IMG_5868.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/smc4j67m_IMG_5869.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/2zb447im_IMG_5870.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/7tkj0b0j_IMG_5871.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/zyyte8o1_IMG_5872.jpeg"
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/2zb447im_IMG_5870.jpeg"
   ],
 
   // FAQ
