@@ -7,9 +7,8 @@ import { mockData } from '../data/mock';
 
 export const Combos = () => {
   const handleReservar = (combo) => {
-    const message = `Olá! Tenho interesse no ${combo.title} - ${combo.days} dias por R$ ${combo.price} por pessoa.`;
-    const url = `${mockData.company.whatsapp}&text=${encodeURIComponent(message)}`;
-    window.open(url, '_blank');
+    // Usar o link direto do WhatsApp Business
+    window.open(mockData.company.whatsapp, '_blank');
   };
 
   return (
