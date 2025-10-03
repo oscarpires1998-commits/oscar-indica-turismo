@@ -168,6 +168,11 @@ export const AdminDashboard = ({ token, onLogout }) => {
             <TabsTrigger value="info">Informações</TabsTrigger>
           </TabsList>
 
+          {/* Combo Editor */}
+          <TabsContent value="combos">
+            <ComboEditor />
+          </TabsContent>
+
           {/* PIX Configuration */}
           <TabsContent value="pix">
             <Card className="shadow-lg">
