@@ -21,7 +21,7 @@ export const mockData = {
 
   // About section
   about: {
-    image: "https://images.unsplash.com/photo-1696946672350-9771ef794701?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85",
+    image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/wiawng5u_IMG_5854.jpeg",
     title: "Nossa Empresa",
     text: "A Oscar Indica Turismo é uma empresa especializada em proporcionar as melhores experiências turísticas em Maceió e região. Com anos de atuação no mercado, conhecemos cada cantinho especial de Alagoas e trabalhamos com guias credenciados para garantir passeios únicos e inesquecíveis. Nosso compromisso é oferecer o melhor atendimento e a tradicional hospitalidade alagoana."
   },
