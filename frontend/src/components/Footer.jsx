@@ -25,8 +25,8 @@ export const Footer = () => {
               </div>
               
               <p className="text-gray-300 leading-relaxed mb-6 max-w-md">
-                Descubra as maravilhas de Maceió com quem realmente conhece cada cantinho especial da cidade. 
-                Experiências únicas, segurança garantida e momentos inesquecíveis.
+                Descubra as maravilhas de Maceió com uma empresa que conhece cada cantinho especial da região. 
+                Experiências únicas, segurança garantida e momentos inesquecíveis com guias profissionais.
               </p>
               
               <div className="flex items-center space-x-4">
