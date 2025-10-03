@@ -32,7 +32,7 @@ export const Hero = () => {
           {/* Badge */}
           <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
             <Star className="text-yellow-400" size={16} />
-            <span className="text-sm font-medium">Guia Credenciado em Maceió</span>
+            <span className="text-sm font-medium">Empresa de Turismo em Maceió</span>
           </div>
 
           {/* Main Title */}
