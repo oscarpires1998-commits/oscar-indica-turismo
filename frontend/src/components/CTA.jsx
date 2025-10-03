@@ -70,8 +70,8 @@ export const CTA = () => {
             
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
               <Star className="text-yellow-400 mx-auto mb-4" size={32} />
-              <h3 className="font-semibold text-lg mb-2">Avaliação</h3>
-              <p className="text-cyan-100 text-sm">5 estrelas - Clientes satisfeitos</p>
+              <h3 className="font-semibold text-lg mb-2">Qualidade</h3>
+              <p className="text-cyan-100 text-sm">Excelência em turismo</p>
             </div>
           </div>
 
