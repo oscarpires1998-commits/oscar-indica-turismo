@@ -124,7 +124,7 @@ export const mockData = {
         price: 200,
         duration: "1h a 1h30",
         notes: "Para 2 pessoas",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/1ofqq01r_IMG_5842.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/8grpfcnp_IMG_5849.jpeg",
         category: "aventura"
       },
       {
