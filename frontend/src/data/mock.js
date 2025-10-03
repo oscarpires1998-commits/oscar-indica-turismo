@@ -5,9 +5,9 @@ export const mockData = {
   company: {
     name: "Oscar Indica Turismo Maceió",
     logo: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/213leths_72341A76-47E8-4E89-B6AB-1B189E362084.png",
-    whatsapp: "https://wa.me/5511970870107?text=Olá!%20Tenho%20interesse%20em%20um%20passeio",
+    whatsapp: "https://wa.me/message/UUE3NEY4HHDRE1",
     instagram: "@oscarindica",
-    phone: "+55 11 97087-0107"
+    phone: "+55 82 9XXXX-XXXX"
   },
 
   // Hero section
