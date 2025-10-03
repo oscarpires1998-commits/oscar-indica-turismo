@@ -1,15 +1,12 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
-import logging
 from pathlib import Path
-from pydantic import BaseModel, Field
-from typing import List
-import uuid
-from datetime import datetime
-
+from datetime import datetime, timedelta
+from pydantic import BaseModel
+from jose import jwt
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -19,57 +16,108 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
-# Create the main app without a prefix
-app = FastAPI()
+# Auth setup
+SECRET_KEY = "oscar-indica-turismo-secret-2025"
+ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7
 
-# Create a router with the /api prefix
-api_router = APIRouter(prefix="/api")
+# Simple Models
+class AdminLogin(BaseModel):
+    username: str
+    password: str
 
+class PixConfig(BaseModel):
+    chave_pix: str
+    tipo_chave: str
 
-# Define Models
-class StatusCheck(BaseModel):
-    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
-    client_name: str
-    timestamp: datetime = Field(default_factory=datetime.utcnow)
+class MessageResponse(BaseModel):
+    success: bool
+    message: str
 
-class StatusCheckCreate(BaseModel):
-    client_name: str
+class TokenResponse(BaseModel):
+    token: str
+    username: str
 
-# Add your routes to the router instead of directly to app
-@api_router.get("/")
-async def root():
-    return {"message": "Hello World"}
-
-@api_router.post("/status", response_model=StatusCheck)
-async def create_status_check(input: StatusCheckCreate):
-    status_dict = input.dict()
-    status_obj = StatusCheck(**status_dict)
-    _ = await db.status_checks.insert_one(status_obj.dict())
-    return status_obj
-
-@api_router.get("/status", response_model=List[StatusCheck])
-async def get_status_checks():
-    status_checks = await db.status_checks.find().to_list(1000)
-    return [StatusCheck(**status_check) for status_check in status_checks]
-
-# Include the router in the main app
-app.include_router(api_router)
+# Create app
+app = FastAPI(title="Oscar Indica Turismo API")
 
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
-    allow_origins=os.environ.get('CORS_ORIGINS', '*').split(','),
+    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# Configure logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
-)
-logger = logging.getLogger(__name__)
+# Routes
+api_router = APIRouter(prefix="/api")
+
+@api_router.get("/")
+async def root():
+    return {"message": "Oscar Indica Turismo API - PIX Management System"}
+
+# Simple PIX config routes
+@api_router.post("/admin/login")
+async def admin_login(login_data: AdminLogin):
+    """Login simples para admin"""
+    # Admin padrão: username=admin, password=oscar123
+    if login_data.username == "admin" and login_data.password == "oscar123":
+        access_token_expires = timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES)
+        access_token = jwt.encode(
+            {"sub": "admin", "exp": datetime.utcnow() + access_token_expires}, 
+            SECRET_KEY, 
+            algorithm=ALGORITHM
+        )
+        return TokenResponse(token=access_token, username="admin")
+    
+    raise HTTPException(status_code=401, detail="Credenciais inválidas")
+
+@api_router.get("/admin/pix")
+async def get_pix_config():
+    """Buscar chave PIX"""
+    config = await db.configuracoes.find_one({})
+    if config and "chave_pix" in config:
+        return {
+            "chave_pix": config["chave_pix"],
+            "tipo_chave": config.get("tipo_chave", "cpf")
+        }
+    return {"chave_pix": "", "tipo_chave": "cpf"}
+
+@api_router.put("/admin/pix")
+async def update_pix_config(pix_config: PixConfig):
+    """Atualizar chave PIX"""
+    try:
+        await db.configuracoes.update_one(
+            {},
+            {"$set": {
+                "chave_pix": pix_config.chave_pix,
+                "tipo_chave": pix_config.tipo_chave,
+                "updated_at": datetime.utcnow()
+            }},
+            upsert=True
+        )
+        return MessageResponse(success=True, message="Chave PIX atualizada com sucesso!")
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+@api_router.get("/configuracoes")
+async def get_public_config():
+    """Configurações públicas"""
+    return {
+        "company": {
+            "name": "Oscar Indica Turismo Maceió",
+            "whatsapp": "https://wa.me/message/UUE3NEY4HHDRE1",
+            "instagram": "@oscarindica"
+        }
+    }
+
+app.include_router(api_router)
+
+@app.on_event("startup")
+async def startup_event():
+    print("🚀 Oscar Indica Turismo API iniciada!")
+    print("📱 Admin: username=admin, password=oscar123")
 
 @app.on_event("shutdown")
-async def shutdown_db_client():
+async def shutdown_event():
     client.close()
