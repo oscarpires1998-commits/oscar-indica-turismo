@@ -27,7 +27,7 @@ export const About = () => {
                   <Award className="text-cyan-600" size={24} />
                 </div>
                 <div>
-                  <div className="font-semibold text-gray-900">Guia Certificado</div>
+                  <div className="font-semibold text-gray-900">Empresa Certificada</div>
                   <div className="text-sm text-gray-600">Maceió & Região</div>
                 </div>
               </div>
