@@ -14,7 +14,7 @@ export const mockData = {
 
   // Hero section
   hero: {
-    backgroundImage: "https://images.unsplash.com/photo-1557858832-b23c89645f0b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
+    backgroundImage: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/v7nqz05o_IMG_5837.jpeg",
     title: "Viva Maceió com a Oscar Indica Turismo",
     subtitle: "Passeios exclusivos com guias credenciados e suporte total"
   },
