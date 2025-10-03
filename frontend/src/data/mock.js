@@ -235,14 +235,19 @@ export const mockData = {
 
   // Gallery images
   gallery: [
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bm8srny0_IMG_5826.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/buxap0kx_IMG_5828.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
-    "https://images.unsplash.com/photo-1557858832-b23c89645f0b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1702743599501-a821d0b38b66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85"
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/iu0ah1wo_IMG_5859.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/5l25jnur_IMG_5860.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/jfcivpll_IMG_5865.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/e1m7pty4_IMG_5866.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/3m611f7m_IMG_5867.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/71y9kpbs_IMG_5868.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/smc4j67m_IMG_5869.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/2zb447im_IMG_5870.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/7tkj0b0j_IMG_5871.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/zyyte8o1_IMG_5872.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/milc422i_IMG_5873.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/5upv30kn_IMG_5874.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/02zn7j5j_IMG_5875.jpeg"
   ],
 
   // FAQ
