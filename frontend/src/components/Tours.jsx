@@ -7,7 +7,7 @@ import { MessageCircle, Clock, MapPin, Info } from 'lucide-react';
 import { mockData } from '../data/mock';
 
 export const Tours = () => {
-  const [activeTab, setActiveTab] = useState('praias');
+  const [activeTab, setActiveTab] = useState('mar');
 
   const handleQueroEsse = (tour) => {
     // Usar o link direto do WhatsApp Business
@@ -15,14 +15,12 @@ export const Tours = () => {
   };
 
   const categories = {
-    praias: { label: 'Praias', icon: '🏖️' },
     mar: { label: 'Mar', icon: '⛵' },
-    aventura: { label: 'Aventura', icon: '🏄‍♂️' },
-    noturno: { label: 'Noturno', icon: '🌙' }
+    aventura: { label: 'Aventura', icon: '🏄‍♂️' }
   };
 
   return (
-    <section id="passeios" className="py-20 bg-gradient-to-br from-gray-50 to-white">
+    <section id="passeios" className="py-12 bg-white">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
