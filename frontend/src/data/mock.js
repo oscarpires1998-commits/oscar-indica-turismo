@@ -265,14 +265,14 @@ export const mockData = {
 
   // Gallery images
   gallery: [
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bm8srny0_IMG_5826.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/buxap0kx_IMG_5828.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
     "https://images.unsplash.com/photo-1557858832-b23c89645f0b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
     "https://images.unsplash.com/photo-1702743599501-a821d0b38b66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1544945582-052b29cd29e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1696946672350-9771ef794701?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1616181839580-afeceae27575?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85",
-    "https://images.unsplash.com/photo-1611681441792-2897411006e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwzfHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85",
-    "https://images.pexels.com/photos/34116007/pexels-photo-34116007.jpeg"
+    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85"
   ],
 
   // FAQ
