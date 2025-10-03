@@ -10,9 +10,8 @@ export const Tours = () => {
   const [activeTab, setActiveTab] = useState('praias');
 
   const handleQueroEsse = (tour) => {
-    const message = `Olá! Quero o passeio "${tour.name}" por R$ ${tour.price} por pessoa.`;
-    const url = `${mockData.company.whatsapp}&text=${encodeURIComponent(message)}`;
-    window.open(url, '_blank');
+    // Usar o link direto do WhatsApp Business
+    window.open(mockData.company.whatsapp, '_blank');
   };
 
   const categories = {
