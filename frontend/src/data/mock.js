@@ -164,7 +164,7 @@ export const mockData = {
         price: 120,
         duration: "Saída 11h45 - retorno 18h",
         notes: "Buscamos no hotel • Almoço incluso • Show ao vivo • Parada na Barra Grande • Feira de artesanato",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/5l25jnur_IMG_5860.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/fj6njeo1_IMG_5876.jpeg",
         category: "mar"
       },
       {
