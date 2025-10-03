@@ -39,7 +39,7 @@ export const Tours = () => {
 
         {/* Tours Tabs */}
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 h-auto p-1 bg-gray-100 rounded-xl mb-12">
+          <TabsList className="grid w-full grid-cols-2 h-auto p-1 bg-gray-100 rounded-xl mb-8">
             {Object.entries(categories).map(([key, category]) => (
               <TabsTrigger
                 key={key}
