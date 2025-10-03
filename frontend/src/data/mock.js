@@ -87,54 +87,159 @@ export const mockData = {
     praias: [
       {
         id: 1,
-        name: "Praias do Sul",
-        description: "Praia do Francês, Barra de São Miguel, Praia do Gunga",
-        price: 80,
-        duration: "8 horas",
-        notes: "Ideal para relaxar e curtir o mar",
-        image: "https://images.unsplash.com/photo-1616181839580-afeceae27575?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85"
+        name: "Maragogi",
+        description: "Piscinas naturais, Caminho de Moisés",
+        price: 120,
+        duration: "Dia inteiro",
+        notes: "Não paga day use (só o que consumir)",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/buxap0kx_IMG_5828.jpeg",
+        category: "praias"
       },
       {
         id: 2,
-        name: "Praias do Norte",
-        description: "Paripueira, Barra de Santo Antônio, Piscinas Naturais",
-        price: 70,
-        duration: "8 horas",
-        notes: "Águas cristalinas e piscinas naturais",
-        image: "https://images.pexels.com/photos/10154915/pexels-photo-10154915.jpeg"
+        name: "Praia do Gunga",
+        description: "Praia paradisíaca com falésias coloridas",
+        price: 40,
+        duration: "Dia inteiro", 
+        notes: "Não paga day use (só o que consumir)",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
+        category: "praias"
+      },
+      {
+        id: 3,
+        name: "Praia do Francês",
+        description: "Uma das praias mais famosas de Alagoas",
+        price: 40,
+        duration: "Dia inteiro",
+        notes: "Não paga day use (só o que consumir)",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
+        category: "praias"
+      },
+      {
+        id: 4,
+        name: "Milagres",
+        description: "São Miguel dos Milagres - paraíso tropical",
+        price: 65,
+        duration: "Dia inteiro",
+        notes: "Day use R$ 30 (opcional)",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        category: "praias"
+      },
+      {
+        id: 5,
+        name: "Carneiros",
+        description: "Praia dos Carneiros - cartão postal de Pernambuco",
+        price: 130,
+        duration: "Dia inteiro",
+        notes: "Transporte ida e volta aos domingos",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        category: "praias"
+      },
+      {
+        id: 6,
+        name: "Porto de Galinhas",
+        description: "Famosas piscinas naturais de Porto de Galinhas",
+        price: 120,
+        duration: "Dia inteiro",
+        notes: "Terça, quinta, sábado e domingo",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+        category: "praias"
+      },
+      {
+        id: 7,
+        name: "Hibiscus",
+        description: "Praia tranquila e preservada",
+        price: 40,
+        duration: "Dia inteiro",
+        notes: "Transporte ida e volta",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        category: "praias"
       }
     ],
     mar: [
       {
-        id: 3,
-        name: "Passeio de Catamaran",
-        description: "Navegação pela costa de Maceió com paradas para banho",
-        price: 60,
-        duration: "4 horas",
-        notes: "Sujeito às condições climáticas",
-        image: "https://images.unsplash.com/photo-1611681441792-2897411006e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwzfHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85"
+        id: 8,
+        name: "Passeio 9 Ilhas",
+        description: "Navegação pelas 9 ilhas com almoço incluso e show ao vivo",
+        price: 120,
+        duration: "Saída 11h45 - retorno 15h",
+        notes: "Almoço incluso + show + parada na Barra Grande",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+        category: "mar"
+      },
+      {
+        id: 9,
+        name: "Lancha Privativa",
+        description: "Passeio de lancha Maceió/Maragogi",
+        price: 120,
+        duration: "Privativo/compartilhado",
+        notes: "Verificar disponibilidade",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        category: "mar"
+      },
+      {
+        id: 10,
+        name: "Foz do Rio São Francisco",
+        description: "Transporte + almoço incluso + passeio de barco",
+        price: 170,
+        duration: "Dia inteiro",
+        notes: "Experiência única no Velho Chico",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        category: "mar"
       }
     ],
     aventura: [
       {
-        id: 4,
-        name: "Passeio de Buggy",
-        description: "Aventura pelas dunas e praias com buggy 4x4",
+        id: 11,
+        name: "Jet Ski",
+        description: "Jet Ski em Maceió/Maragogi",
+        price: 150,
+        duration: "15 a 20 minutos",
+        notes: "Drone a negociar",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        category: "aventura"
+      },
+      {
+        id: 12,
+        name: "Buggy/Gunga",
+        description: "Passeio de buggy pela Praia do Gunga",
+        price: 75,
+        duration: "1h a 1h30",
+        notes: "Por pessoa",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
+        category: "aventura"
+      },
+      {
+        id: 13,
+        name: "Quadriciclo",
+        description: "Aventura de quadriciclo pelas trilhas",
+        price: 200,
+        duration: "2 horas",
+        notes: "Para 2 pessoas",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bm8srny0_IMG_5826.jpeg",
+        category: "aventura"
+      },
+      {
+        id: 14,
+        name: "Jangada Milagres",
+        description: "Passeio de jangada com piscinas naturais e boia de melancia",
         price: 100,
-        duration: "6 horas",
-        notes: "Emoção garantida!",
-        image: "https://images.unsplash.com/photo-1551560506-6274399b7f81?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHw0fHxNYWNlaSVDMyVCMyUyMGJlYWNoJTIwQnJhemlsfGVufDB8fHx8MTc1OTQ2ODUwNnww&ixlib=rb-4.1.0&q=85"
+        duration: "Meio dia",
+        notes: "Por pessoa",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bm8srny0_IMG_5826.jpeg",
+        category: "aventura"
       }
     ],
     noturno: [
       {
-        id: 5,
-        name: "City Tour Noturno",
-        description: "Conheça os pontos turísticos de Maceió à noite",
-        price: 50,
-        duration: "3 horas",
-        notes: "Experiência única da cidade",
-        image: "https://images.pexels.com/photos/3002804/pexels-photo-3002804.jpeg"
+        id: 15,
+        name: "Banho de Lua",
+        description: "Banho de Lua com DJ ao vivo, espetáculo de fogo e bebidas",
+        price: 80,
+        duration: "Noite",
+        notes: "21h30 - pura diversão de R$ 100 por R$ 79,99",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+        category: "noturno"
       }
     ]
   },
