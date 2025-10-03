@@ -13,9 +13,12 @@ import {
   CheckCircle, 
   AlertCircle,
   User,
-  Settings
+  Settings,
+  Edit3,
+  DollarSign
 } from 'lucide-react';
 import axios from 'axios';
+import { ComboEditor } from './ComboEditor';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
