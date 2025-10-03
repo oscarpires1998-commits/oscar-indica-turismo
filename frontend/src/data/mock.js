@@ -157,6 +157,18 @@ export const mockData = {
         image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/fwwil8ig_IMG_5843.jpeg",
         category: "aventura"
       }
+    ],
+    noturno: [
+      {
+        id: 8,
+        name: "Banho de Lua Inesquecível",
+        description: "21h30 de pura diversão - DJ ao vivo, espetáculo de fogo e bebidas",
+        price: 80,
+        duration: "Noite toda",
+        notes: "Muita animação e alegria • Bebidas no local • De R$ 100 por R$ 79,99",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/1f49v24s_IMG_5847.jpeg",
+        category: "noturno"
+      }
     ]
   },
 
