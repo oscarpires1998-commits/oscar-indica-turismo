@@ -88,11 +88,11 @@ export const mockData = {
       {
         id: 1,
         name: "Maragogi",
-        description: "Piscinas naturais, Caminho de Moisés",
+        description: "Piscinas naturais e Caminho de Moisés",
         price: 120,
         duration: "Dia inteiro",
-        notes: "Não paga day use (só o que consumir)",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/buxap0kx_IMG_5828.jpeg",
+        notes: "Transporte ida e volta • Não paga day use do restaurante (só o que consumir)",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/iu0ah1wo_IMG_5859.jpeg",
         category: "praias"
       },
       {
@@ -101,8 +101,8 @@ export const mockData = {
         description: "Praia paradisíaca com falésias coloridas",
         price: 40,
         duration: "Dia inteiro", 
-        notes: "Não paga day use (só o que consumir)",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
+        notes: "Transporte ida e volta • Não paga day use (só o que consumir) • Passeio a parte",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/smc4j67m_IMG_5869.jpeg",
         category: "praias"
       },
       {
@@ -111,8 +111,8 @@ export const mockData = {
         description: "Uma das praias mais famosas de Alagoas",
         price: 40,
         duration: "Dia inteiro",
-        notes: "Não paga day use (só o que consumir)",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
+        notes: "Transporte ida e volta • Não paga day use (só o que consumir) • Passeio a parte",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/71y9kpbs_IMG_5868.jpeg",
         category: "praias"
       },
       {
@@ -121,8 +121,8 @@ export const mockData = {
         description: "São Miguel dos Milagres - paraíso tropical",
         price: 65,
         duration: "Dia inteiro",
-        notes: "Day use R$ 30 (opcional)",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        notes: "Transporte ida e volta • Day use R$ 30 • Passeio a parte",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/3m611f7m_IMG_5867.jpeg",
         category: "praias"
       },
       {
@@ -132,7 +132,7 @@ export const mockData = {
         price: 130,
         duration: "Dia inteiro",
         notes: "Transporte ida e volta aos domingos",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/e1m7pty4_IMG_5866.jpeg",
         category: "praias"
       },
       {
@@ -141,8 +141,8 @@ export const mockData = {
         description: "Famosas piscinas naturais de Porto de Galinhas",
         price: 120,
         duration: "Dia inteiro",
-        notes: "Terça, quinta, sábado e domingo",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+        notes: "Transporte ida e volta",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/milc422i_IMG_5873.jpeg",
         category: "praias"
       },
       {
@@ -152,7 +152,7 @@ export const mockData = {
         price: 40,
         duration: "Dia inteiro",
         notes: "Transporte ida e volta",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/zyyte8o1_IMG_5872.jpeg",
         category: "praias"
       }
     ],
@@ -160,21 +160,21 @@ export const mockData = {
       {
         id: 8,
         name: "Passeio 9 Ilhas",
-        description: "Navegação pelas 9 ilhas com almoço incluso e show ao vivo",
+        description: "Navegação completa conhecendo as 9 ilhas",
         price: 120,
-        duration: "Saída 11h45 - retorno 15h",
-        notes: "Almoço incluso + show + parada na Barra Grande",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+        duration: "Saída 11h45 - retorno 18h",
+        notes: "Buscamos no hotel • Almoço incluso • Show ao vivo • Parada na Barra Grande • Feira de artesanato",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/5l25jnur_IMG_5860.jpeg",
         category: "mar"
       },
       {
         id: 9,
-        name: "Lancha Privativa",
-        description: "Passeio de lancha Maceió/Maragogi",
+        name: "Lancha Maceió/Maragogi",
+        description: "Passeio de lancha exclusivo",
         price: 120,
-        duration: "Privativo/compartilhado",
-        notes: "Verificar disponibilidade",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        duration: "Meio dia",
+        notes: "Privativo ou compartilhado • Verificar disponibilidade",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/02zn7j5j_IMG_5875.jpeg",
         category: "mar"
       },
       {
@@ -184,7 +184,7 @@ export const mockData = {
         price: 170,
         duration: "Dia inteiro",
         notes: "Experiência única no Velho Chico",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/7tkj0b0j_IMG_5871.jpeg",
         category: "mar"
       }
     ],
@@ -195,50 +195,20 @@ export const mockData = {
         description: "Jet Ski em Maceió/Maragogi",
         price: 150,
         duration: "15 a 20 minutos",
-        notes: "Drone a negociar",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/du8955za_IMG_5831.jpeg",
-        category: "aventura"
-      },
-      {
-        id: 12,
-        name: "Buggy/Gunga",
-        description: "Passeio de buggy pela Praia do Gunga",
-        price: 75,
-        duration: "1h a 1h30",
-        notes: "Por pessoa",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/4fneif36_IMG_5829.jpeg",
-        category: "aventura"
-      },
-      {
-        id: 13,
-        name: "Quadriciclo",
-        description: "Aventura de quadriciclo pelas trilhas",
-        price: 200,
-        duration: "2 horas",
-        notes: "Para 2 pessoas",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bm8srny0_IMG_5826.jpeg",
-        category: "aventura"
-      },
-      {
-        id: 14,
-        name: "Jangada Milagres",
-        description: "Passeio de jangada com piscinas naturais e boia de melancia",
-        price: 100,
-        duration: "Meio dia",
-        notes: "Por pessoa",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bm8srny0_IMG_5826.jpeg",
+        notes: "Drone a negociar • Por pessoa",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/5upv30kn_IMG_5874.jpeg",
         category: "aventura"
       }
     ],
     noturno: [
       {
-        id: 15,
-        name: "Banho de Lua",
-        description: "Banho de Lua com DJ ao vivo, espetáculo de fogo e bebidas",
+        id: 12,
+        name: "Banho de Lua Inesquecível",
+        description: "21h30 de pura diversão - DJ ao vivo, espetáculo de fogo e bebidas",
         price: 80,
-        duration: "Noite",
-        notes: "21h30 - pura diversão de R$ 100 por R$ 79,99",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xymgxhg9_IMG_5827.jpeg",
+        duration: "Noite toda",
+        notes: "Muita animação e alegria • Bebidas no local • De R$ 100 por R$ 79,99",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/jfcivpll_IMG_5865.jpeg",
         category: "noturno"
       }
     ]
