@@ -71,7 +71,7 @@ export const About = () => {
                 <CardContent className="p-6 text-center">
                   <Award className="text-green-600 mx-auto mb-2" size={24} />
                   <div className="font-semibold text-gray-900">100%</div>
-                  <div className="text-sm text-gray-600">Certificado</div>
+                  <div className="text-sm text-gray-600">Profissional</div>
                 </CardContent>
               </Card>
             </div>
