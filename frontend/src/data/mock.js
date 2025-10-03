@@ -146,8 +146,8 @@ export const mockData = {
     },
     {
       icon: "Award",
-      title: "Guia credenciado",
-      description: "Profissional certificado e experiente"
+      title: "Guias credenciados",
+      description: "Profissionais certificados e experientes"
     },
     {
       icon: "Headphones",
