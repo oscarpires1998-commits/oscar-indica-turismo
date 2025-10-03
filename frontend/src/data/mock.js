@@ -30,27 +30,52 @@ export const mockData = {
       id: 1,
       days: 2,
       title: "Combo 2 Dias",
-      description: "Perfeito para conhecer o essencial de Maceió",
-      includes: ["Transporte incluído", "Guia credenciado", "City Tour", "Praias do Sul"],
-      price: 280,
+      description: "Maragogi + Praia do Gunga",
+      includes: [
+        "Maragogi - Transporte ida e volta",
+        "Piscinas naturais e Caminho de Moisés",
+        "Não paga day use (só o que consumir)",
+        "Praia do Gunga - Transporte ida e volta",
+        "Guia e motorista credenciado",
+        "Busca direto no hotel",
+        "Suporte completo durante todo o passeio"
+      ],
+      price: 155,
       image: "https://images.unsplash.com/photo-1702743599501-a821d0b38b66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85"
     },
     {
       id: 2,
       days: 3,
       title: "Combo 3 Dias",
-      description: "Explore Maceió e arredores com tranquilidade",
-      includes: ["Transporte incluído", "Guia credenciado", "Praias do Sul e Norte", "Passeio de Buggy", "São Miguel dos Milagres"],
-      price: 420,
+      description: "Maragogi + Praia do Gunga + Milagres",
+      includes: [
+        "Maragogi - Piscinas naturais e Caminho de Moisés",
+        "Praia do Gunga - Transporte ida e volta",
+        "Milagres - Transporte ida e volta",
+        "Não paga day use (só o que consumir)",
+        "Guia e motorista credenciado",
+        "Busca direto no hotel",
+        "Suporte completo durante todo o passeio"
+      ],
+      price: 200,
       image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85"
     },
     {
       id: 3,
       days: 4,
       title: "Combo 4 Dias",
-      description: "A experiência completa de Alagoas",
-      includes: ["Transporte incluído", "Guia credenciado", "Todas as praias", "Passeio de Buggy", "São Miguel dos Milagres", "Maragogi"],
-      price: 560,
+      description: "Experiência completa: Maragogi + Gunga + Milagres + Francês",
+      includes: [
+        "Maragogi - Piscinas naturais e Caminho de Moisés",
+        "Praia do Gunga - Transporte ida e volta",
+        "Milagres - Transporte ida e volta",
+        "Praia do Francês - Transporte ida e volta",
+        "Não paga day use (só o que consumir)",
+        "Guia e motorista credenciado",
+        "Busca direto no hotel",
+        "Suporte completo durante todo o passeio"
+      ],
+      price: 225,
       image: "https://images.unsplash.com/photo-1544945582-052b29cd29e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85"
     }
   ],
