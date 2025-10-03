@@ -215,6 +215,7 @@ export const mockData = {
 
   // Gallery images
   gallery: [
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/ezudv8dy_IMG_5879.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/wiawng5u_IMG_5854.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/xwjiga3t_IMG_5855.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/sufxyrh2_IMG_5856.jpeg",
@@ -237,7 +238,7 @@ export const mockData = {
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/fwwil8ig_IMG_5843.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/v7nqz05o_IMG_5837.jpeg",
     "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bygrdrn2_IMG_5835.jpeg",
-    "https://customer-assets.emergentagent.com/job_oscar indica/artifacts/i01cdv2b_IMG_5838.jpeg"
+    "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/i01cdv2b_IMG_5838.jpeg"
   ],
 
   // FAQ
