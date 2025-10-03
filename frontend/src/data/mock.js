@@ -106,6 +106,28 @@ export const mockData = {
         category: "mar"
       }
     ],
+    praias: [
+      {
+        id: 9,
+        name: "Praia do Francês",
+        description: "Uma das praias mais famosas de Alagoas com letreiro 'EU AMO BRASIL'",
+        price: 40,
+        duration: "Dia inteiro",
+        notes: "Transporte ida e volta • Não paga day use (só o que consumir)",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/wwafehon_IMG_5850.jpeg",
+        category: "praias"
+      },
+      {
+        id: 10,
+        name: "Porto de Galinhas",
+        description: "Famosas piscinas naturais de Porto de Galinhas com jangada tradicional",
+        price: 120,
+        duration: "Dia inteiro", 
+        notes: "Transporte ida e volta • Passeio de jangada incluso",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/ffi4ug9q_IMG_5851.jpeg",
+        category: "praias"
+      }
+    ],
     aventura: [
       {
         id: 3,
