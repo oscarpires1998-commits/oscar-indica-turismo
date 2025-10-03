@@ -136,6 +136,26 @@ export const mockData = {
         notes: "7 min: R$ 300 • 10 min: R$ 350",
         image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/zyyte8o1_IMG_5872.jpeg",
         category: "aventura"
+      },
+      {
+        id: 6,
+        name: "Helicóptero Maceió",
+        description: "Passeio de helicóptero sobrevoando Maceió e região",
+        price: 450,
+        duration: "10 a 15 minutos",
+        notes: "Vista única da cidade e praias • Experiência inesquecível",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/ch0x2ijk_IMG_5839.jpeg",
+        category: "aventura"
+      },
+      {
+        id: 7,
+        name: "Tirolesa Aventura",
+        description: "Tirolesa e atividades de arborismo em meio à natureza",
+        price: 80,
+        duration: "2 horas",
+        notes: "Adrenalina garantida • Equipamentos inclusos • Para todos os níveis",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/fwwil8ig_IMG_5843.jpeg",
+        category: "aventura"
       }
     ]
   },
