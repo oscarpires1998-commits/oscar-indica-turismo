@@ -102,7 +102,7 @@ export const mockData = {
         price: 170,
         duration: "Por consultar",
         notes: "Experiência única com recifes visíveis",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/milc422i_IMG_5873.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/kvktpgyx_IMG_5840.jpeg",
         category: "mar"
       }
     ],
