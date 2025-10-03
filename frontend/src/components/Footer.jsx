@@ -48,6 +48,18 @@ export const Footer = () => {
                   <Instagram size={16} className="mr-2" />
                   Instagram
                 </Button>
+
+                <Button
+                  size="sm"
+                  variant="outline"
+                  onClick={() => window.open(mockData.company.tiktok_url, '_blank')}
+                  className="border-gray-600 text-gray-300 hover:bg-gray-800 hover:text-white"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" className="mr-2">
+                    <path d="M19.321 5.562a5.124 5.124 0 0 1-.443-.258 6.228 6.228 0 0 1-1.137-.966c-.849-.849-1.204-1.924-1.204-2.338C16.537 1.647 16.183 1 15.659 1H12.8v13.365c0 .588-.24 1.117-.628 1.505a2.18 2.18 0 0 1-1.543.64c-1.204 0-2.18-.976-2.18-2.18 0-1.204.976-2.18 2.18-2.18.24 0 .471.049.684.137V9.756a4.728 4.728 0 0 0-.684-.049C6.585 9.707 4 12.293 4 15.636S6.585 21.565 9.929 21.565s5.929-2.586 5.929-5.929V9.317c1.018.628 2.225 1.018 3.543 1.018V7.478c-.849 0-1.647-.24-2.286-.684-.628-.434-1.137-1.018-1.446-1.732-.24-.573-.347-1.204-.348-1.5z"/>
+                  </svg>
+                  TikTok
+                </Button>
               </div>
             </div>
 
