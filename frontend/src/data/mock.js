@@ -43,7 +43,7 @@ export const mockData = {
         "Suporte completo durante todo o passeio"
       ],
       price: 155,
-      image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/umk0xyf2_IMG_5845.jpeg"
+      image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/wiawng5u_IMG_5854.jpeg"
     },
     {
       id: 2,
