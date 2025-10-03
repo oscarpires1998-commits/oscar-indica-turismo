@@ -208,7 +208,7 @@ export const mockData = {
         price: 80,
         duration: "Noite toda",
         notes: "Muita animação e alegria • Bebidas no local • De R$ 100 por R$ 79,99",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/jfcivpll_IMG_5865.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/6e35foya_IMG_5864.jpeg",
         category: "noturno"
       }
     ]
