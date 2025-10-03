@@ -14,7 +14,7 @@ export const mockData = {
   hero: {
     backgroundImage: "https://images.unsplash.com/photo-1557858832-b23c89645f0b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc1OTQxNjU0Mnww&ixlib=rb-4.1.0&q=85",
     title: "Viva Maceió com a Oscar Indica Turismo",
-    subtitle: "Passeios exclusivos, guia credenciado e suporte total"
+    subtitle: "Passeios exclusivos com guias credenciados e suporte total"
   },
 
   // About section
