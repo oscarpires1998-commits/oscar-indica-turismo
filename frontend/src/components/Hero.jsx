@@ -42,7 +42,7 @@ export const Hero = () => {
 
           {/* Subtitle */}
           <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-2xl mx-auto">
-            {mockData.hero.subtitle}
+            Passeios exclusivos com guias credenciados e suporte total
           </p>
 
           {/* CTA Buttons */}
