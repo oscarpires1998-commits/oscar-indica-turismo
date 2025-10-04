@@ -136,7 +136,7 @@ export const mockData = {
         price: 75,
         duration: "Consultar duração",
         notes: "Privativo e compartilhado • Consultar valores e duração",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bbwobc7u_IMG_5875.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/8nvlkehs_IMG_5834.jpeg",
         category: "aventura"
       },
       {
