@@ -92,7 +92,7 @@ export const mockData = {
         price: 80,
         duration: "Meio dia",
         notes: "Privativo e compartilhado • Verificar disponibilidade",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/7tkj0b0j_IMG_5871.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/bygrdrn2_IMG_5835.jpeg",
         category: "mar"
       },
       {
