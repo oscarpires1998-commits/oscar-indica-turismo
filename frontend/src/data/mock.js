@@ -156,7 +156,7 @@ export const mockData = {
         price: 300,
         duration: "7 ou 10 minutos",
         notes: "7 min: R$ 300 • 10 min: R$ 350",
-        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/zyyte8o1_IMG_5872.jpeg",
+        image: "https://customer-assets.emergentagent.com/job_oscarindica/artifacts/ezudv8dy_IMG_5879.jpeg",
         category: "aventura"
       },
       {
