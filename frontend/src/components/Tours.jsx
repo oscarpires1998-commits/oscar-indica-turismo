@@ -10,8 +10,16 @@ export const Tours = () => {
   const [activeTab, setActiveTab] = useState('mar');
 
   const handleQueroEsse = (tour) => {
-    // Usar o link direto do WhatsApp Business (igual aos outros botões)
-    window.open(mockData.company.whatsapp, '_blank');
+    // Link direto para o chat com mensagem específica
+    const message = `Olá! Tenho interesse no passeio ${tour.name} - R$ ${tour.price}`;
+    const encodedMessage = encodeURIComponent(message);
+    
+    // Tentar diferentes formatos para WhatsApp Business
+    const businessLink = `https://wa.me/message/UUE3NEY4HHDRE1`;
+    const linkWithMessage = `https://wa.me/5511978771080?text=${encodedMessage}`;
+    
+    // Usar o número PIX como WhatsApp se o business link não funcionar
+    window.open(linkWithMessage, '_blank');
   };
 
   const categories = {
