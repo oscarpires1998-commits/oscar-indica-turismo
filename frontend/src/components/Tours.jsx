@@ -18,7 +18,7 @@ export const Tours = () => {
     const businessLink = `https://wa.me/message/UUE3NEY4HHDRE1`;
     const linkWithMessage = `https://wa.me/5511978771080?text=${encodedMessage}`;
     
-    // Usar o número PIX como WhatsApp se o business link não funcionar
+    // Usar o número correto para chat direto
     window.open(linkWithMessage, '_blank');
   };
 
