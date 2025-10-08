@@ -104,7 +104,7 @@ const Footer = () => {
                   title="WhatsApp"
                 >
                   <img 
-                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/cf748vzp_IMG_6656.png" 
+                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jmxet54z_IMG_6657.jpeg" 
                     alt="WhatsApp" 
                     className="w-full h-full object-contain"
                   />
