@@ -197,7 +197,7 @@ export const individualTours = [
     price: "130",
     duration: "Dia completo",
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jtv7edms_IMG_6792.jpeg",
     details: "Saída de Maceió • Transporte ida e volta aos domingos • Igrejinha à beira-mar • Águas mornas e cristalinas"
   },
   {
