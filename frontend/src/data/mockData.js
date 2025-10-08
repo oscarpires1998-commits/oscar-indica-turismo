@@ -159,6 +159,56 @@ export const individualTours = [
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg",
     details: "Saída de Maceió • Saída 11:45 até 18:00 • Almoço incluso • Show ao vivo • Feira de artesanato no Jaraguá"
+  },
+  {
+    id: 11,
+    title: "Hibiscus",
+    description: "Um dos beach clubs mais famosos do litoral de Alagoas! O Hibiscus combina boa música, culinária regional e uma vista deslumbrante do mar. Ideal para quem busca conforto, estrutura e diversão à beira-mar.",
+    price: "40",
+    duration: "Dia inteiro",
+    category: "Mar",
+    image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    details: "Saída de Maceió • Transporte ida e volta incluso • Beach club com estrutura completa"
+  },
+  {
+    id: 12,
+    title: "Foz do Rio São Francisco",
+    description: "Conheça o encontro majestoso entre o rio São Francisco e o mar! Um passeio encantador com travessia de barco, dunas, paisagens únicas e um delicioso almoço incluso. Uma experiência imperdível para todas as idades.",
+    price: "170",
+    duration: "Dia completo",
+    category: "Mar",
+    image: "https://images.unsplash.com/photo-1573160103600-19bb3cd0d0f9?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    details: "Saída de Maceió • Transporte ida e volta • Almoço incluso • Passeio de barco • Dunas e paisagens únicas"
+  },
+  {
+    id: 13,
+    title: "Porto de Galinhas",
+    description: "Descubra as piscinas naturais mais famosas do Nordeste! Porto de Galinhas encanta com seu mar cristalino, jangadas coloridas e clima vibrante. Ideal para quem busca um dia completo de lazer e beleza natural.",
+    price: "120",
+    duration: "Dia completo",
+    category: "Mar",
+    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    details: "Saída de Maceió • Transporte ida e volta • Não paga day use (só o que consumir) • Terça, quinta, sábado e domingo • Passeio à parte"
+  },
+  {
+    id: 14,
+    title: "Praia dos Carneiros",
+    description: "Um dos destinos mais paradisíacos de Pernambuco! A Praia dos Carneiros é conhecida pela charmosa igrejinha à beira-mar e suas águas mornas e cristalinas. Perfeita para fotos, banho de mar e um dia inesquecível de descanso.",
+    price: "130",
+    duration: "Dia completo",
+    category: "Mar",
+    image: "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    details: "Saída de Maceió • Transporte ida e volta aos domingos • Igrejinha à beira-mar • Águas mornas e cristalinas"
+  },
+  {
+    id: 15,
+    title: "Dunas de Marapé",
+    description: "Viva uma experiência única nas Dunas de Marapé, onde o encontro do rio com o mar cria um cenário encantador. Inclui travessia de barco, almoço regional e tempo livre para relaxar e curtir as belezas naturais da região.",
+    price: "170",
+    duration: "Dia completo", 
+    category: "Mar",
+    image: "https://images.unsplash.com/photo-1571059510726-d45793e6ebf8?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    details: "Saída de Maceió • Transporte ida e volta • Almoço regional incluso • Passeio de barco • Encontro do rio com o mar"
   }
 ];
 
