@@ -109,14 +109,7 @@ const Combos = () => {
                       : 'bg-gray-800 hover:bg-gray-900 text-white'
                   }`}
                 >
-                  <div className="w-4 h-4 flex items-center justify-center">
-                    <img 
-                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/10vlxtr3_IMG_6660.png" 
-                      alt="WhatsApp" 
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
-                  Reservar no WhatsApp
+Reservar no WhatsApp
                 </Button>
               </CardContent>
             </Card>
