@@ -171,7 +171,7 @@ const Footer = () => {
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 flex items-center justify-center">
                     <img 
-                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
+                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/a02tnvza_IMG_6659.png" 
                       alt="TikTok" 
                       className="w-full h-full object-contain"
                     />
