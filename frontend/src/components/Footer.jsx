@@ -137,33 +137,39 @@ const Footer = () => {
               <h4 className="text-lg font-semibold mb-4 text-cyan-400">Contato</h4>
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
-                  <img 
-                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
-                    alt="WhatsApp" 
-                    className="w-5 h-5"
-                  />
+                  <div className="w-8 h-8 flex items-center justify-center">
+                    <img 
+                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/cf748vzp_IMG_6656.png" 
+                      alt="WhatsApp" 
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
                   <div>
                     <div className="font-medium">WhatsApp</div>
                     <div className="text-sm text-gray-400">Resposta rápida e atendimento personalizado</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <img 
-                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
-                    alt="Instagram" 
-                    className="w-5 h-5"
-                  />
+                  <div className="w-8 h-8 flex items-center justify-center">
+                    <img 
+                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
+                      alt="Instagram" 
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
                   <div>
                     <div className="font-medium">Instagram</div>
                     <div className="text-sm text-gray-400">@vemcomvitor_</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <img 
-                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
-                    alt="TikTok" 
-                    className="w-5 h-5"
-                  />
+                  <div className="w-8 h-8 flex items-center justify-center">
+                    <img 
+                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
+                      alt="TikTok" 
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
                   <div>
                     <div className="font-medium">TikTok</div>
                     <div className="text-sm text-gray-400">@vemcomvitor</div>
