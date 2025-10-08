@@ -18,24 +18,14 @@ const Hero = () => {
       <div 
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: `url('data:image/svg+xml,${encodeURIComponent(`
-            <svg width="1920" height="800" viewBox="0 0 1920 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect width="1920" height="800" fill="url(#gradient)"/>
-              <defs>
-                <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" style="stop-color:#0891b2;stop-opacity:0.9" />
-                  <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0.7" />
-                </linearGradient>
-              </defs>
-            </svg>
-          `)}')`,
+          backgroundImage: `url('https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/koc4bjoa_dc05bfed-b79e-4822-b7ea-d9e2156c4251.jpeg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat'
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-black/30"></div>
+        <div className="absolute inset-0 bg-black/40"></div>
       </div>
 
       {/* Content */}
