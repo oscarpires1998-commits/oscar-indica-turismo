@@ -26,7 +26,7 @@ export const combos = [
     duration: "3 dias",
     minGroup: 2,
     popular: true,
-    image: "https://images.unsplash.com/photo-1573160103600-19bb3cd0d0f9?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/28pbxipm_IMG_6755.jpeg",
     includes: [
       "Maragogi - Piscinas naturais e Caminho de Moisés",
       "Praia do Gunga - Transporte ida e volta",
