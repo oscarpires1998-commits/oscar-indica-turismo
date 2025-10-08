@@ -32,9 +32,9 @@ const Footer = () => {
           <Button 
             onClick={() => window.open(whatsappUrl, '_blank')}
             size="lg"
-            className="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-xl text-lg transform hover:scale-105 transition-all duration-200"
+            className="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-xl text-lg transform hover:scale-105 transition-all duration-200 flex items-center gap-2"
           >
-            📱 Reservar Agora no WhatsApp
+            💬 Reservar Agora no WhatsApp
           </Button>
           
           {/* Social Links */}
