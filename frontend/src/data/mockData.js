@@ -157,7 +157,7 @@ export const individualTours = [
     price: "120",
     duration: "Dia completo",
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1573159968935-c4ad90c07fb7?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg",
     details: "Saída de Maceió • Saída 11:45 até 18:00 • Almoço incluso • Show ao vivo • Feira de artesanato no Jaraguá"
   }
 ];
