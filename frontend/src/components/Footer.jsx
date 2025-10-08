@@ -94,39 +94,39 @@ const Footer = () => {
                   onClick={() => window.open(whatsappUrl, '_blank')}
                   variant="outline"
                   size="icon"
-                  className="border-green-500 text-green-400 hover:bg-green-500 hover:text-white"
+                  className="border-green-500 hover:bg-green-500 p-2"
                   title="WhatsApp"
                 >
                   <img 
-                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
+                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/cf748vzp_IMG_6656.png" 
                     alt="WhatsApp" 
-                    className="w-5 h-5"
+                    className="w-full h-full object-contain"
                   />
                 </Button>
                 <Button 
                   onClick={() => window.open(instagramUrl, '_blank')}
                   variant="outline"
                   size="icon"
-                  className="border-pink-500 text-pink-400 hover:bg-pink-500 hover:text-white"
+                  className="border-pink-500 hover:bg-pink-500 p-2"
                   title="Instagram"
                 >
                   <img 
                     src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
                     alt="Instagram" 
-                    className="w-5 h-5"
+                    className="w-full h-full object-contain"
                   />
                 </Button>
                 <Button 
                   onClick={() => window.open(tiktokUrl, '_blank')}
                   variant="outline"
                   size="icon"
-                  className="border-gray-500 text-gray-400 hover:bg-gray-500 hover:text-white"
+                  className="border-gray-500 hover:bg-gray-500 p-2"
                   title="TikTok"
                 >
                   <img 
                     src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
                     alt="TikTok" 
-                    className="w-5 h-5"
+                    className="w-full h-full object-contain"
                   />
                 </Button>
               </div>
