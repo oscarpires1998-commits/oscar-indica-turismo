@@ -112,9 +112,9 @@ const Header = () => {
               <div className="px-3 py-2">
                 <Button 
                   onClick={() => window.open(whatsappUrl, '_blank')}
-                  className="bg-green-500 hover:bg-green-600 text-white font-medium px-4 py-2 rounded-lg w-full"
+                  className="bg-green-500 hover:bg-green-600 text-white font-medium px-4 py-2 rounded-lg w-full flex items-center justify-center gap-2"
                 >
-                  📱 WhatsApp
+                  💬 WhatsApp
                 </Button>
               </div>
             </div>
