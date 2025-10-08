@@ -62,23 +62,23 @@ const FAQ = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
               onClick={() => window.open(whatsappUrl, '_blank')}
-              className="bg-green-500 hover:bg-green-600 text-white font-medium px-8 py-3 rounded-lg"
+              className="bg-green-500 hover:bg-green-600 text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              Falar no WhatsApp
+              💬 Falar no WhatsApp
             </Button>
             <Button 
               onClick={() => window.open(instagramUrl, '_blank')}
               variant="outline" 
-              className="border-pink-500 text-pink-600 hover:bg-pink-500 hover:text-white font-medium px-8 py-3 rounded-lg"
+              className="border-pink-500 text-pink-600 hover:bg-pink-500 hover:text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              Ver no Instagram
+              📸 Ver no Instagram
             </Button>
             <Button 
               onClick={() => window.open('https://tiktok.com/@vemcomvitor', '_blank')}
               variant="outline" 
-              className="border-gray-500 text-gray-600 hover:bg-gray-500 hover:text-white font-medium px-8 py-3 rounded-lg"
+              className="border-gray-500 text-gray-600 hover:bg-gray-500 hover:text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              Ver no TikTok
+              🎵 Ver no TikTok
             </Button>
           </div>
         </div>
