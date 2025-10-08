@@ -137,7 +137,7 @@ export const individualTours = [
     price: "150",
     duration: "15 a 20 min",
     category: "Aventura",
-    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e8svojel_IMG_6775.jpeg",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wpwkfcbe_IMG_6781.jpeg",
     details: "Saída de Maceió • Maceió / Maragogi • Drone a negociar • Experiência individual"
   },
   {
