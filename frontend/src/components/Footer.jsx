@@ -36,6 +36,24 @@ const Footer = () => {
           >
             📱 Reservar Agora no WhatsApp
           </Button>
+          
+          {/* Social Links */}
+          <div className="flex justify-center gap-4 mt-6">
+            <Button 
+              onClick={() => window.open(instagramUrl, '_blank')}
+              variant="ghost"
+              className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium"
+            >
+              Instagram
+            </Button>
+            <Button 
+              onClick={() => window.open(tiktokUrl, '_blank')}
+              variant="ghost"
+              className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium"
+            >
+              TikTok
+            </Button>
+          </div>
         </div>
       </div>
 
