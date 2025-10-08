@@ -97,7 +97,7 @@ export const individualTours = [
     price: "120",
     duration: "Dia inteiro",
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1573159968935-c4ad90c07fb7?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/po9m74k7_IMG_6784.jpeg",
     details: "Saída de Maceió • Transporte incluso • Não paga day use do restaurante (só o que consumir)"
   },
   {
