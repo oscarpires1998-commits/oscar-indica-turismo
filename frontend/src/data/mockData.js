@@ -177,7 +177,7 @@ export const individualTours = [
     price: "170",
     duration: "Dia completo",
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1573160103600-19bb3cd0d0f9?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1zisx1wq_IMG_6788.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Almoço incluso • Passeio de barco • Dunas e paisagens únicas"
   },
   {
