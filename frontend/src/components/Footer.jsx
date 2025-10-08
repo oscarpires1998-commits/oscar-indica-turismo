@@ -42,16 +42,16 @@ const Footer = () => {
             <Button 
               onClick={() => window.open(instagramUrl, '_blank')}
               variant="ghost"
-              className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium"
+              className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium flex items-center gap-2"
             >
-              Instagram
+              📸 Instagram
             </Button>
             <Button 
               onClick={() => window.open(tiktokUrl, '_blank')}
               variant="ghost"
-              className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium"
+              className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium flex items-center gap-2"
             >
-              TikTok
+              🎵 TikTok
             </Button>
           </div>
         </div>
