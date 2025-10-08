@@ -84,11 +84,11 @@ export const individualTours = [
     id: 3,
     title: "Banho de Lua Inesquecível",
     description: "2h30 de pura diversão com DJ ao vivo, espetáculo de fogo impressionante, bebidas disponíveis no local e muita animação",
-    price: "79.99",
+    price: "80",
     duration: "2h30",
     category: "Mar",
     image: "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
-    details: "Saída de Maceió • Promoção especial de R$ 100 por R$ 79,99 • Experiência noturna única"
+    details: "Saída de Maceió • R$ 80 por pessoa • Experiência noturna única"
   },
   {
     id: 4,
