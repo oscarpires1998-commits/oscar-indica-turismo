@@ -69,9 +69,9 @@ const Hero = () => {
           <Button 
             onClick={() => window.open(whatsappUrl, '_blank')}
             variant="outline" 
-            className="border-white text-white hover:bg-white hover:text-gray-900 font-medium px-8 py-3 rounded-lg text-lg transition-all duration-300"
+            className="border-white text-white hover:bg-white hover:text-gray-900 font-medium px-8 py-3 rounded-lg text-lg transition-all duration-300 flex items-center gap-2"
           >
-            📱 Fale no WhatsApp
+            💬 Fale no WhatsApp
           </Button>
         </div>
 
