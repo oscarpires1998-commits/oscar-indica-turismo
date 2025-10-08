@@ -212,23 +212,13 @@ export const individualTours = [
   },
   {
     id: 16,
-    title: "Paramotor Maceió - 7 minutos",
+    title: "Paramotor Maceió",
     description: "Sobrevoe o litoral de Maceió e contemple uma das vistas mais incríveis do Nordeste! O passeio de paramotor é uma experiência inesquecível para quem busca aventura, liberdade e emoção. Tudo com segurança e acompanhamento profissional.",
     price: "300",
-    duration: "7 minutos",
+    duration: "7 a 10 min",
     category: "Aventura",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg",
-    details: "Em Maceió • Vista panorâmica do litoral • Acompanhamento profissional • Equipamentos de segurança inclusos • Experiência única"
-  },
-  {
-    id: 17,
-    title: "Paramotor Maceió - 10 minutos",
-    description: "Sobrevoe o litoral de Maceió e contemple uma das vistas mais incríveis do Nordeste! O passeio de paramotor é uma experiência inesquecível para quem busca aventura, liberdade e emoção. Tudo com segurança e acompanhamento profissional.",
-    price: "350",
-    duration: "10 minutos",
-    category: "Aventura", 
-    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg",
-    details: "Em Maceió • Vista panorâmica do litoral • Acompanhamento profissional • Equipamentos de segurança inclusos • Experiência estendida"
+    details: "Em Maceió • 7 min: R$ 300 | 10 min: R$ 350 • Vista panorâmica do litoral • Acompanhamento profissional • Equipamentos de segurança inclusos"
   }
 ];
 
