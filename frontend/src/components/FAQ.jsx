@@ -64,21 +64,36 @@ const FAQ = () => {
               onClick={() => window.open(whatsappUrl, '_blank')}
               className="bg-green-500 hover:bg-green-600 text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              💬 Falar no WhatsApp
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
+                alt="WhatsApp" 
+                className="w-4 h-4 filter brightness-0 invert"
+              />
+              Falar no WhatsApp
             </Button>
             <Button 
               onClick={() => window.open(instagramUrl, '_blank')}
               variant="outline" 
               className="border-pink-500 text-pink-600 hover:bg-pink-500 hover:text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              📸 Ver no Instagram
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
+                alt="Instagram" 
+                className="w-4 h-4"
+              />
+              Ver no Instagram
             </Button>
             <Button 
               onClick={() => window.open('https://tiktok.com/@vemcomvitor', '_blank')}
               variant="outline" 
               className="border-gray-500 text-gray-600 hover:bg-gray-500 hover:text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              🎵 Ver no TikTok
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
+                alt="TikTok" 
+                className="w-4 h-4"
+              />
+              Ver no TikTok
             </Button>
           </div>
         </div>
