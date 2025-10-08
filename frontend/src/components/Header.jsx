@@ -121,7 +121,14 @@ const Header = () => {
                   onClick={() => window.open(whatsappUrl, '_blank')}
                   className="bg-green-500 hover:bg-green-600 text-white font-medium px-4 py-2 rounded-lg w-full flex items-center justify-center gap-2"
                 >
-WhatsApp
+                  <div className="w-4 h-4 flex items-center justify-center">
+                    <img 
+                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/r8dwhbxp_IMG_6657.jpeg" 
+                      alt="WhatsApp" 
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  WhatsApp
                 </Button>
               </div>
             </div>
