@@ -87,7 +87,7 @@ export const individualTours = [
     price: "80",
     duration: "2h30",
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/97lf12ta_IMG_6769.jpeg",
     details: "Saída de Maceió • R$ 80 por pessoa • Experiência noturna única"
   },
   {
