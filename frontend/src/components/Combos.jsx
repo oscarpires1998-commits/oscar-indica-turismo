@@ -103,13 +103,13 @@ const Combos = () => {
                 {/* CTA Button */}
                 <Button 
                   onClick={() => window.open(generateWhatsAppUrl(combo), '_blank')}
-                  className={`w-full font-semibold py-3 rounded-lg transition-all duration-300 ${
+                  className={`w-full font-semibold py-3 rounded-lg transition-all duration-300 flex items-center justify-center gap-2 ${
                     combo.popular 
                       ? 'bg-cyan-500 hover:bg-cyan-600 text-white' 
                       : 'bg-gray-800 hover:bg-gray-900 text-white'
                   }`}
                 >
-                  📱 Reservar no WhatsApp
+                  💬 Reservar no WhatsApp
                 </Button>
               </CardContent>
             </Card>
