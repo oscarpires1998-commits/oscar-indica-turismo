@@ -67,7 +67,7 @@ export const individualTours = [
     price: "80",
     duration: "Meio dia",
     category: "Mar",
-    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/omiki2yu_IMG_6762.jpeg",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/ps0lwyut_IMG_6764.jpeg",
     details: "Saída de Maceió • Privativo e compartilhado • Verificar disponibilidade"
   },
   {
