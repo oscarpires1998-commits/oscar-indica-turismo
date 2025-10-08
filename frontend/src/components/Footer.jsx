@@ -117,7 +117,7 @@ const Footer = () => {
                   title="Instagram"
                 >
                   <img 
-                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
+                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2gouaw7n_IMG_6658.jpeg" 
                     alt="Instagram" 
                     className="w-full h-full object-contain"
                   />
