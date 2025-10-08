@@ -69,9 +69,16 @@ const FAQ = () => {
             <Button 
               onClick={() => window.open(instagramUrl, '_blank')}
               variant="outline" 
-              className="border-cyan-500 text-cyan-600 hover:bg-cyan-500 hover:text-white font-medium px-8 py-3 rounded-lg"
+              className="border-pink-500 text-pink-600 hover:bg-pink-500 hover:text-white font-medium px-8 py-3 rounded-lg"
             >
               Ver no Instagram
+            </Button>
+            <Button 
+              onClick={() => window.open('https://tiktok.com/@vemcomvitor', '_blank')}
+              variant="outline" 
+              className="border-gray-500 text-gray-600 hover:bg-gray-500 hover:text-white font-medium px-8 py-3 rounded-lg"
+            >
+              Ver no TikTok
             </Button>
           </div>
         </div>
