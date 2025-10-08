@@ -102,6 +102,13 @@ const Footer = () => {
                     <div className="text-sm text-gray-400">@vemcomvitor_</div>
                   </div>
                 </div>
+                <div className="flex items-center gap-3">
+                  <Music className="h-5 w-5 text-gray-400" />
+                  <div>
+                    <div className="font-medium">TikTok</div>
+                    <div className="text-sm text-gray-400">@vemcomvitor</div>
+                  </div>
+                </div>
               </div>
             </div>
 
