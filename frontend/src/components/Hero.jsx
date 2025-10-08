@@ -71,7 +71,12 @@ const Hero = () => {
             variant="outline" 
             className="border-white text-white hover:bg-white hover:text-gray-900 font-medium px-8 py-3 rounded-lg text-lg transition-all duration-300 flex items-center gap-2"
           >
-            💬 Fale no WhatsApp
+            <img 
+              src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
+              alt="WhatsApp" 
+              className="w-4 h-4 filter brightness-0 invert"
+            />
+            Fale no WhatsApp
           </Button>
         </div>
 
