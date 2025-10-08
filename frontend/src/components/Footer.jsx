@@ -80,24 +80,27 @@ const Footer = () => {
                   variant="outline"
                   size="icon"
                   className="border-green-500 text-green-400 hover:bg-green-500 hover:text-white"
+                  title="WhatsApp"
                 >
-                  <MessageCircle className="h-5 w-5" />
+                  <span className="text-lg">💬</span>
                 </Button>
                 <Button 
                   onClick={() => window.open(instagramUrl, '_blank')}
                   variant="outline"
                   size="icon"
                   className="border-pink-500 text-pink-400 hover:bg-pink-500 hover:text-white"
+                  title="Instagram"
                 >
-                  <Instagram className="h-5 w-5" />
+                  <span className="text-lg">📸</span>
                 </Button>
                 <Button 
                   onClick={() => window.open(tiktokUrl, '_blank')}
                   variant="outline"
                   size="icon"
                   className="border-gray-500 text-gray-400 hover:bg-gray-500 hover:text-white"
+                  title="TikTok"
                 >
-                  <Music className="h-5 w-5" />
+                  <span className="text-lg">🎵</span>
                 </Button>
               </div>
             </div>
