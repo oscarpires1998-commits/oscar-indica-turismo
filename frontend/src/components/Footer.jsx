@@ -44,14 +44,24 @@ const Footer = () => {
               variant="ghost"
               className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium flex items-center gap-2"
             >
-              📸 Instagram
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
+                alt="Instagram" 
+                className="w-4 h-4"
+              />
+              Instagram
             </Button>
             <Button 
               onClick={() => window.open(tiktokUrl, '_blank')}
               variant="ghost"
               className="text-cyan-100 hover:text-white hover:bg-white/20 font-medium flex items-center gap-2"
             >
-              🎵 TikTok
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
+                alt="TikTok" 
+                className="w-4 h-4"
+              />
+              TikTok
             </Button>
           </div>
         </div>
