@@ -110,21 +110,21 @@ const Footer = () => {
               <h4 className="text-lg font-semibold mb-4 text-cyan-400">Contato</h4>
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
-                  <MessageCircle className="h-5 w-5 text-green-400" />
+                  <span className="text-xl">💬</span>
                   <div>
                     <div className="font-medium">WhatsApp</div>
                     <div className="text-sm text-gray-400">Resposta rápida e atendimento personalizado</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Instagram className="h-5 w-5 text-pink-400" />
+                  <span className="text-xl">📸</span>
                   <div>
                     <div className="font-medium">Instagram</div>
                     <div className="text-sm text-gray-400">@vemcomvitor_</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Music className="h-5 w-5 text-gray-400" />
+                  <span className="text-xl">🎵</span>
                   <div>
                     <div className="font-medium">TikTok</div>
                     <div className="text-sm text-gray-400">@vemcomvitor</div>
