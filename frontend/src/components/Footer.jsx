@@ -36,7 +36,7 @@ const Footer = () => {
           >
             <div className="w-6 h-6 flex items-center justify-center">
               <img 
-                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/10vlxtr3_IMG_6660.png" 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/r8dwhbxp_IMG_6657.jpeg" 
                 alt="WhatsApp" 
                 className="w-full h-full object-contain"
               />
