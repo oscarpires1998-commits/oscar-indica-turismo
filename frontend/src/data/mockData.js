@@ -207,7 +207,7 @@ export const individualTours = [
     price: "170",
     duration: "Dia completo", 
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1571059510726-d45793e6ebf8?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Almoço regional incluso • Passeio de barco • Encontro do rio com o mar"
   },
   {
