@@ -34,11 +34,13 @@ const Footer = () => {
             size="lg"
             className="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-xl text-lg transform hover:scale-105 transition-all duration-200 flex items-center gap-2"
           >
-            <img 
-              src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
-              alt="WhatsApp" 
-              className="w-5 h-5 filter brightness-0 invert"
-            />
+            <div className="w-6 h-6 flex items-center justify-center">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/cf748vzp_IMG_6656.png" 
+                alt="WhatsApp" 
+                className="w-full h-full object-contain filter brightness-0 invert"
+              />
+            </div>
             Reservar Agora no WhatsApp
           </Button>
           
