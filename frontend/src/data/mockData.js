@@ -7,7 +7,7 @@ export const combos = [
     duration: "2 dias",
     minGroup: 2,
     popular: false,
-    image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e0qsef3f_IMG_6750.jpeg",
     includes: [
       "Maragogi - Transporte ida e volta",
       "Piscinas naturais e Caminho de Moisés",
