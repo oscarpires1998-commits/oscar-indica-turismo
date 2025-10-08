@@ -145,7 +145,7 @@ const Footer = () => {
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 flex items-center justify-center">
                     <img 
-                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/cf748vzp_IMG_6656.png" 
+                      src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jmxet54z_IMG_6657.jpeg" 
                       alt="WhatsApp" 
                       className="w-full h-full object-contain"
                     />
