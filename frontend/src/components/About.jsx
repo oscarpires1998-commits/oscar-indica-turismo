@@ -12,7 +12,7 @@ const About = () => {
           <div className="relative">
             <div className="aspect-w-4 aspect-h-3 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop&crop=center&auto=format&q=80"
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/001uwaim_ec677cf1-028c-446c-9c7c-ca14a2ca5539.jpeg"
                 alt="Vitor - Guia de Turismo" 
                 className="w-full h-full object-cover"
               />
