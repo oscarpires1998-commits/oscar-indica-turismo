@@ -36,9 +36,9 @@ const Footer = () => {
           >
             <div className="w-6 h-6 flex items-center justify-center">
               <img 
-                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jmxet54z_IMG_6657.jpeg" 
+                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/10vlxtr3_IMG_6660.png" 
                 alt="WhatsApp" 
-                className="w-full h-full object-contain filter brightness-0 invert"
+                className="w-full h-full object-contain"
               />
             </div>
             Reservar Agora no WhatsApp
