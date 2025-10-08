@@ -71,14 +71,7 @@ const Hero = () => {
             variant="outline" 
             className="border-white text-white hover:bg-white hover:text-gray-900 font-medium px-8 py-3 rounded-lg text-lg transition-all duration-300 flex items-center gap-2"
           >
-            <div className="w-5 h-5 flex items-center justify-center">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/10vlxtr3_IMG_6660.png" 
-                alt="WhatsApp" 
-                className="w-full h-full object-contain"
-              />
-            </div>
-            Fale no WhatsApp
+Fale no WhatsApp
           </Button>
         </div>
 
