@@ -163,13 +163,28 @@ export const individualTours = [
 ];
 
 export const galleryImages = [
-  "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
-  "https://images.unsplash.com/photo-1571059510726-d45793e6ebf8?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
-  "https://images.unsplash.com/photo-1573160103600-19bb3cd0d0f9?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
-  "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
-  "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
-  "https://images.unsplash.com/photo-1573159968935-c4ad90c07fb7?w=600&h=400&fit=crop&crop=center&auto=format&q=80",
-  "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=600&h=400&fit=crop&crop=center&auto=format&q=80"
+  // Hero e About
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/koc4bjoa_dc05bfed-b79e-4822-b7ea-d9e2156c4251.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/001uwaim_ec677cf1-028c-446c-9c7c-ca14a2ca5539.jpeg",
+  
+  // Combos
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e0qsef3f_IMG_6750.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/28pbxipm_IMG_6755.jpeg", 
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/rpebafjc_IMG_6759.jpeg",
+  
+  // Passeios Aquáticos
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/ps0lwyut_IMG_6764.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/k8s500ak_IMG_6767.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/97lf12ta_IMG_6769.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wtcweg98_IMG_6772.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/tz1sai5w_IMG_6784.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg",
+  
+  // Praias e Aventuras
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1dno5njt_IMG_6775.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hw3njliv_IMG_6785.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/zuginhfv_IMG_6779.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wpwkfcbe_IMG_6781.jpeg"
 ];
 
 export const faqs = [
