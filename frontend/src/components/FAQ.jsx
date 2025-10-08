@@ -64,11 +64,13 @@ const FAQ = () => {
               onClick={() => window.open(whatsappUrl, '_blank')}
               className="bg-green-500 hover:bg-green-600 text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              <img 
-                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
-                alt="WhatsApp" 
-                className="w-4 h-4 filter brightness-0 invert"
-              />
+              <div className="w-5 h-5 flex items-center justify-center">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/cf748vzp_IMG_6656.png" 
+                  alt="WhatsApp" 
+                  className="w-full h-full object-contain filter brightness-0 invert"
+                />
+              </div>
               Falar no WhatsApp
             </Button>
             <Button 
@@ -76,11 +78,13 @@ const FAQ = () => {
               variant="outline" 
               className="border-pink-500 text-pink-600 hover:bg-pink-500 hover:text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              <img 
-                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
-                alt="Instagram" 
-                className="w-4 h-4"
-              />
+              <div className="w-5 h-5 flex items-center justify-center">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
+                  alt="Instagram" 
+                  className="w-full h-full object-contain"
+                />
+              </div>
               Ver no Instagram
             </Button>
             <Button 
@@ -88,11 +92,13 @@ const FAQ = () => {
               variant="outline" 
               className="border-gray-500 text-gray-600 hover:bg-gray-500 hover:text-white font-medium px-8 py-3 rounded-lg flex items-center gap-2"
             >
-              <img 
-                src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
-                alt="TikTok" 
-                className="w-4 h-4"
-              />
+              <div className="w-5 h-5 flex items-center justify-center">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
+                  alt="TikTok" 
+                  className="w-full h-full object-contain"
+                />
+              </div>
               Ver no TikTok
             </Button>
           </div>
