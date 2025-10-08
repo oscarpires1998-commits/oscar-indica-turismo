@@ -223,26 +223,24 @@ export const individualTours = [
 ];
 
 export const galleryImages = [
-  // Combos Vem com Vitor
+  // Combos - Fotos enviadas por você
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e0qsef3f_IMG_6750.jpeg", // Combo 2 Dias
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/28pbxipm_IMG_6755.jpeg", // Combo 3 Dias
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/rpebafjc_IMG_6759.jpeg", // Combo 4 Dias
   
-  // Passeios Principais
+  // Passeios - Fotos enviadas por você
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/ps0lwyut_IMG_6764.jpeg", // Piscinas Naturais
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/k8s500ak_IMG_6767.jpeg", // Caiaque Transparente
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/97lf12ta_IMG_6769.jpeg", // Banho de Lua
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wtcweg98_IMG_6772.jpeg", // Maragogi
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/tz1sai5w_IMG_6784.jpeg", // Passeio de Lancha
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg", // 9 Ilhas
-  
-  // Praias e Aventuras
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1dno5njt_IMG_6775.jpeg", // Praia do Gunga
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hw3njliv_IMG_6785.jpeg", // Praia do Francês
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/zuginhfv_IMG_6779.jpeg", // Milagres
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wpwkfcbe_IMG_6781.jpeg", // Jet Ski
   
-  // Novos Destinos
+  // Novos Destinos - Fotos enviadas por você
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg", // Dunas de Marapé
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/x2odrxo9_IMG_6803.jpeg", // Hibiscus
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jtv7edms_IMG_6792.jpeg", // Praia dos Carneiros
