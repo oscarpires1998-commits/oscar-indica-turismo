@@ -82,7 +82,11 @@ const Footer = () => {
                   className="border-green-500 text-green-400 hover:bg-green-500 hover:text-white"
                   title="WhatsApp"
                 >
-                  <span className="text-lg">💬</span>
+                  <img 
+                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
+                    alt="WhatsApp" 
+                    className="w-5 h-5"
+                  />
                 </Button>
                 <Button 
                   onClick={() => window.open(instagramUrl, '_blank')}
@@ -91,7 +95,11 @@ const Footer = () => {
                   className="border-pink-500 text-pink-400 hover:bg-pink-500 hover:text-white"
                   title="Instagram"
                 >
-                  <span className="text-lg">📸</span>
+                  <img 
+                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/5aon8aa8_IMG_6654.jpeg" 
+                    alt="Instagram" 
+                    className="w-5 h-5"
+                  />
                 </Button>
                 <Button 
                   onClick={() => window.open(tiktokUrl, '_blank')}
@@ -100,7 +108,11 @@ const Footer = () => {
                   className="border-gray-500 text-gray-400 hover:bg-gray-500 hover:text-white"
                   title="TikTok"
                 >
-                  <span className="text-lg">🎵</span>
+                  <img 
+                    src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/2hvq73yr_IMG_6655.jpeg" 
+                    alt="TikTok" 
+                    className="w-5 h-5"
+                  />
                 </Button>
               </div>
             </div>
