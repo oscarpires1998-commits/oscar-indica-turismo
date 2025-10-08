@@ -147,7 +147,7 @@ export const individualTours = [
     price: "120",
     duration: "Meio dia",
     category: "Mar",
-    image: "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=400&h=300&fit=crop&crop=center&auto=format&q=80",
+    image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/193izpue_IMG_6772.jpeg",
     details: "Saída de Maceió • Maceió / Maragogi • Privativo e compartilhado • Verificar disponibilidade • Experiência exclusiva"
   },
   {
