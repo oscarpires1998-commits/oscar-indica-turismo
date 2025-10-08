@@ -34,7 +34,12 @@ const Footer = () => {
             size="lg"
             className="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-xl text-lg transform hover:scale-105 transition-all duration-200 flex items-center gap-2"
           >
-            💬 Reservar Agora no WhatsApp
+            <img 
+              src="https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/uwcjdfxf_IMG_6653.jpeg" 
+              alt="WhatsApp" 
+              className="w-5 h-5 filter brightness-0 invert"
+            />
+            Reservar Agora no WhatsApp
           </Button>
           
           {/* Social Links */}
