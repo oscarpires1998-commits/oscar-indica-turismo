@@ -223,9 +223,7 @@ export const individualTours = [
 ];
 
 export const galleryImages = [
-  // APENAS as fotos que você enviou hoje para os passeios específicos
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/koc4bjoa_dc05bfed-b79e-4822-b7ea-d9e2156c4251.jpeg", // Foto de capa inicial
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/001uwaim_ec677cf1-028c-446c-9c7c-ca14a2ca5539.jpeg", // Boia melancia
+  // Fotos dos passeios que você enviou especificamente
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e0qsef3f_IMG_6750.jpeg", // Combo 2 Dias
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/28pbxipm_IMG_6755.jpeg", // Combo 3 Dias
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/rpebafjc_IMG_6759.jpeg", // Combo 4 Dias
@@ -242,7 +240,14 @@ export const galleryImages = [
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/x2odrxo9_IMG_6803.jpeg", // Hibiscus
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/xjsas7k0_IMG_6809.jpeg", // Porto de Galinhas
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg", // Dunas de Marapé
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg"  // Paramotor
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg", // Paramotor
+  
+  // 5 novas fotos autênticas que você acabou de enviar
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/exmid3fq_dd977089-f64d-4a8d-a49e-13418789e766.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/kgroxxjd_77f87c28-7072-4dae-a14f-e0eab9ea838b.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8tqut59y_2878587a-111d-4c2a-9a3b-50e88be90c30.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hrabv3zy_25497d01-d804-4054-b322-61391554320a.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jx3l4nfm_f7a18909-5a7d-4e49-860b-5f16c4ff987b.jpeg"
 ];
 
 export const faqs = [
