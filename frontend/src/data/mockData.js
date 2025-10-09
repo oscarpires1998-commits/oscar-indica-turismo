@@ -113,7 +113,7 @@ export const individualTours = [
   {
     id: 6,
     title: "Praia do Francês",
-    description: "Uma das praias mais famosas de Alagoas com letreiro 'EU AMO BRASIL' e águas cristalinas perfeitas para relaxar",
+    description: "Uma das praias mais famosas de Alagoas com águas cristalinas perfeitas para relaxar e curtir a praia",
     price: "40",
     duration: "Dia inteiro",
     category: "Mar",
