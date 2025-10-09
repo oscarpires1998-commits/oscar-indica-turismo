@@ -65,7 +65,7 @@ export const individualTours = [
     title: "Piscinas Naturais",
     description: "Passeio para piscinas naturais em Maceió (Ponta Verde ou Pajuçara)",
     price: "80",
-    duration: "Meio dia",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/ps0lwyut_IMG_6764.jpeg",
     details: "Saída de Maceió • Privativo e compartilhado • Verificar disponibilidade"
@@ -145,7 +145,7 @@ export const individualTours = [
     title: "Passeio de Lancha",
     description: "Passeio exclusivo de lancha pelas águas cristalinas de Maceió ou Maragogi. Experiência VIP com acesso aos melhores pontos",
     price: "120",
-    duration: "Meio dia",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/tz1sai5w_IMG_6784.jpeg",
     details: "Saída de Maceió • Maceió / Maragogi • Privativo e compartilhado • Verificar disponibilidade • Experiência exclusiva"
