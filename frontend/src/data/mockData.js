@@ -115,7 +115,7 @@ export const individualTours = [
     title: "Praia do Francês",
     description: "Uma das praias mais famosas de Alagoas com águas cristalinas perfeitas para relaxar e curtir a praia",
     price: "40",
-    duration: "07:00 às 16:00",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hw3njliv_IMG_6785.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Não paga day use (só o que consumir) • Passeio a parte"
