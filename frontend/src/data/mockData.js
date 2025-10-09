@@ -155,7 +155,7 @@ export const individualTours = [
     title: "9 Ilhas",
     description: "Passeio completo conhecendo as 9 ilhas com almoço regional incluso, show ao vivo a bordo e parada para banho na Barra Grande",
     price: "120",
-    duration: "Dia completo",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg",
     details: "Saída de Maceió • Saída 11:45 até 18:00 • Almoço incluso • Show ao vivo • Feira de artesanato no Jaraguá"
@@ -175,7 +175,7 @@ export const individualTours = [
     title: "Foz do Rio São Francisco",
     description: "Conheça o encontro majestoso entre o rio São Francisco e o mar! Um passeio encantador com travessia de barco, dunas, paisagens únicas e um delicioso almoço incluso. Uma experiência imperdível para todas as idades.",
     price: "170",
-    duration: "Dia completo",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1zisx1wq_IMG_6788.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Almoço incluso • Passeio de barco • Dunas e paisagens únicas"
@@ -185,7 +185,7 @@ export const individualTours = [
     title: "Porto de Galinhas",
     description: "Descubra as piscinas naturais mais famosas do Nordeste! Porto de Galinhas encanta com seu mar cristalino, jangadas coloridas e clima vibrante. Ideal para quem busca um dia completo de lazer e beleza natural.",
     price: "120",
-    duration: "Dia completo",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/xjsas7k0_IMG_6809.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Não paga day use (só o que consumir) • Terça, quinta, sábado e domingo • Passeio à parte"
@@ -195,7 +195,7 @@ export const individualTours = [
     title: "Praia dos Carneiros",
     description: "Um dos destinos mais paradisíacos de Pernambuco! A Praia dos Carneiros é conhecida pela charmosa igrejinha à beira-mar e suas águas mornas e cristalinas. Perfeita para fotos, banho de mar e um dia inesquecível de descanso.",
     price: "130",
-    duration: "Dia completo",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jtv7edms_IMG_6792.jpeg",
     details: "Saída de Maceió • Transporte ida e volta aos domingos • Igrejinha à beira-mar • Águas mornas e cristalinas"
@@ -205,7 +205,7 @@ export const individualTours = [
     title: "Dunas de Marapé",
     description: "Viva uma experiência única nas Dunas de Marapé, onde o encontro do rio com o mar cria um cenário encantador. Inclui travessia de barco, almoço regional e tempo livre para relaxar e curtir as belezas naturais da região.",
     price: "170",
-    duration: "Dia completo", 
+    duration: "Duração a consultar", 
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Almoço regional incluso • Passeio de barco • Encontro do rio com o mar"
