@@ -168,7 +168,7 @@ export const individualTours = [
     duration: "Dia inteiro",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/x2odrxo9_IMG_6803.jpeg",
-    details: "Saída de Maceió • Transporte ida e volta incluso • Beach club com estrutura completa"
+    details: "Saída de Maceió • Transporte ida e volta incluso • Beach club com estrutura completa • Day use a parte"
   },
   {
     id: 12,
