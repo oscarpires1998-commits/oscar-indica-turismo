@@ -242,12 +242,15 @@ export const galleryImages = [
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg", // Dunas de Marapé
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg", // Paramotor
   
-  // 5 novas fotos autênticas que você acabou de enviar
+  // 8 novas fotos autênticas que você acabou de enviar
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/exmid3fq_dd977089-f64d-4a8d-a49e-13418789e766.jpeg",
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/kgroxxjd_77f87c28-7072-4dae-a14f-e0eab9ea838b.jpeg",
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8tqut59y_2878587a-111d-4c2a-9a3b-50e88be90c30.jpeg",
   "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hrabv3zy_25497d01-d804-4054-b322-61391554320a.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jx3l4nfm_f7a18909-5a7d-4e49-860b-5f16c4ff987b.jpeg"
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jx3l4nfm_f7a18909-5a7d-4e49-860b-5f16c4ff987b.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8lnkwqyg_b81f9535-f4b5-4228-ae75-b6c3d796b5f8.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/idwsry15_194e0ba8-fac4-4fc2-bb76-060d285fb65f.jpeg",
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/lk214yiy_1c7569d7-2ee4-467d-8633-807092d093b5.jpeg"
 ];
 
 export const faqs = [
