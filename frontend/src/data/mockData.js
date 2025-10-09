@@ -128,7 +128,7 @@ export const individualTours = [
     duration: "Dia inteiro",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/zuginhfv_IMG_6779.jpeg",
-    details: "Saída de Maceió • Transporte ida e volta • Day use 30$ • Passeio a parte"
+    details: "Saída de Maceió • Transporte ida e volta • Day use R$ 30,00 • Passeio a parte"
   },
   {
     id: 8,
