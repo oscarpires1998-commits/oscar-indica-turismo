@@ -95,7 +95,7 @@ export const individualTours = [
     title: "Maragogi",
     description: "Transporte ida e volta para as famosas piscinas naturais e Caminho de Moisés. Experiência única nas águas cristalinas",
     price: "120",
-    duration: "Dia inteiro",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wtcweg98_IMG_6772.jpeg",
     details: "Saída de Maceió • Transporte incluso • Não paga day use do restaurante (só o que consumir)"
@@ -105,7 +105,7 @@ export const individualTours = [
     title: "Praia do Gunga",
     description: "Uma das praias mais famosas de Alagoas com falésias coloridas e mar cristalino. Transporte ida e volta incluso",
     price: "40",
-    duration: "Dia inteiro",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1dno5njt_IMG_6775.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Não paga day use (só o que consumir) • Passeio a parte"
@@ -125,7 +125,7 @@ export const individualTours = [
     title: "Milagres",
     description: "Águas cristalinas paradisíacas perfeitas para um banho relaxante. Uma experiência única em praias praticamente desertas",
     price: "65",
-    duration: "Dia inteiro",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/zuginhfv_IMG_6779.jpeg",
     details: "Saída de Maceió • Transporte ida e volta • Day use R$ 30,00 • Passeio a parte"
@@ -165,7 +165,7 @@ export const individualTours = [
     title: "Hibiscus",
     description: "Um dos beach clubs mais famosos do litoral de Alagoas! O Hibiscus combina boa música, culinária regional e uma vista deslumbrante do mar. Ideal para quem busca conforto, estrutura e diversão à beira-mar.",
     price: "40",
-    duration: "Dia inteiro",
+    duration: "Duração a consultar",
     category: "Mar",
     image: "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/x2odrxo9_IMG_6803.jpeg",
     details: "Saída de Maceió • Transporte ida e volta incluso • Beach club com estrutura completa • Day use a parte"
