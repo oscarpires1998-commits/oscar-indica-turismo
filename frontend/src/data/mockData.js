@@ -223,34 +223,32 @@ export const individualTours = [
 ];
 
 export const galleryImages = [
-  // Fotos dos passeios que você enviou especificamente
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e0qsef3f_IMG_6750.jpeg", // Combo 2 Dias
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/28pbxipm_IMG_6755.jpeg", // Combo 3 Dias
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/rpebafjc_IMG_6759.jpeg", // Combo 4 Dias
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/ps0lwyut_IMG_6764.jpeg", // Piscinas Naturais
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/k8s500ak_IMG_6767.jpeg", // Caiaque Transparente
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/97lf12ta_IMG_6769.jpeg", // Banho de Lua
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wtcweg98_IMG_6772.jpeg", // Maragogi
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1dno5njt_IMG_6775.jpeg", // Praia do Gunga
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wpwkfcbe_IMG_6781.jpeg", // Jet Ski
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/tz1sai5w_IMG_6784.jpeg", // Passeio de Lancha
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hw3njliv_IMG_6785.jpeg", // Praia do Francês
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg", // 9 Ilhas
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jtv7edms_IMG_6792.jpeg", // Praia dos Carneiros
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/x2odrxo9_IMG_6803.jpeg", // Hibiscus
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/xjsas7k0_IMG_6809.jpeg", // Porto de Galinhas
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg", // Dunas de Marapé
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg", // Paramotor
-  
-  // 8 novas fotos autênticas que você acabou de enviar
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/exmid3fq_dd977089-f64d-4a8d-a49e-13418789e766.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/kgroxxjd_77f87c28-7072-4dae-a14f-e0eab9ea838b.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8tqut59y_2878587a-111d-4c2a-9a3b-50e88be90c30.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hrabv3zy_25497d01-d804-4054-b322-61391554320a.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jx3l4nfm_f7a18909-5a7d-4e49-860b-5f16c4ff987b.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8lnkwqyg_b81f9535-f4b5-4228-ae75-b6c3d796b5f8.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/idwsry15_194e0ba8-fac4-4fc2-bb76-060d285fb65f.jpeg",
-  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/lk214yiy_1c7569d7-2ee4-467d-8633-807092d093b5.jpeg"
+  // Apenas as primeiras 25 fotos - EXATAMENTE como você pediu
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/e0qsef3f_IMG_6750.jpeg", // 1 - Combo 2 Dias
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/28pbxipm_IMG_6755.jpeg", // 2 - Combo 3 Dias
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/rpebafjc_IMG_6759.jpeg", // 3 - Combo 4 Dias
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/ps0lwyut_IMG_6764.jpeg", // 4 - Piscinas Naturais
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/k8s500ak_IMG_6767.jpeg", // 5 - Caiaque Transparente
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/97lf12ta_IMG_6769.jpeg", // 6 - Banho de Lua
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wtcweg98_IMG_6772.jpeg", // 7 - Maragogi
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/1dno5njt_IMG_6775.jpeg", // 8 - Praia do Gunga
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wpwkfcbe_IMG_6781.jpeg", // 9 - Jet Ski
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/tz1sai5w_IMG_6784.jpeg", // 10 - Passeio de Lancha
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hw3njliv_IMG_6785.jpeg", // 11 - Praia do Francês
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/wdosorfd_IMG_6788.jpeg", // 12 - 9 Ilhas
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jtv7edms_IMG_6792.jpeg", // 13 - Praia dos Carneiros
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/x2odrxo9_IMG_6803.jpeg", // 14 - Hibiscus
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/xjsas7k0_IMG_6809.jpeg", // 15 - Porto de Galinhas
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/fbjc5s1s_IMG_6812.jpeg", // 16 - Dunas de Marapé
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/v0hhbzbc_IMG_6814.jpeg", // 17 - Paramotor
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/exmid3fq_dd977089-f64d-4a8d-a49e-13418789e766.jpeg", // 18
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/kgroxxjd_77f87c28-7072-4dae-a14f-e0eab9ea838b.jpeg", // 19
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8tqut59y_2878587a-111d-4c2a-9a3b-50e88be90c30.jpeg", // 20
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/hrabv3zy_25497d01-d804-4054-b322-61391554320a.jpeg", // 21
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/jx3l4nfm_f7a18909-5a7d-4e49-860b-5f16c4ff987b.jpeg", // 22
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/8lnkwqyg_b81f9535-f4b5-4228-ae75-b6c3d796b5f8.jpeg", // 23
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/idwsry15_194e0ba8-fac4-4fc2-bb76-060d285fb65f.jpeg", // 24
+  "https://customer-assets.emergentagent.com/job_clone-customize-1/artifacts/lk214yiy_1c7569d7-2ee4-467d-8633-807092d093b5.jpeg" // 25 - ÚLTIMA FOTO
 ];
 
 export const faqs = [
