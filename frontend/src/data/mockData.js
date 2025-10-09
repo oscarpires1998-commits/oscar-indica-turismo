@@ -30,7 +30,7 @@ export const combos = [
     includes: [
       "Maragogi - Piscinas naturais e Caminho de Moisés",
       "Praia do Gunga - Transporte ida e volta",
-      "Milagres - Transporte ida e volta",
+      "Milagres - Transporte ida e volta (Day use R$ 30,00)",
       "Não paga day use (só o que consumir)",
       "Guia e motorista credenciado",
       "Busca direto no hotel",
